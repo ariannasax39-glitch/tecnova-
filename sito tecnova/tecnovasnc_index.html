@@ -1,0 +1,252 @@
+<!--
+File: tecnovasnc_index.html
+Single-file website (HTML + CSS + JS) per Tecnova SNC
+Istruzioni:
+1) Salva questo file come index.html
+2) Crea una cartella "assets" nella stessa directory e inserisci:
+   - logo.png (il logo che hai fornito)
+   - hero.jpg (immagine grande per l'hero)
+   - gallery1.jpg, gallery2.jpg, gallery3.jpg (foto provvisorie o reali)
+3) Apri index.html nel browser per vedere l'anteprima.
+4) Per pubblicare online: carica tutti i file (index.html e cartella assets) sul provider di hosting scelto e imposta il dominio tecnovasnc.it verso l'hosting (A record o CNAME).
+
+NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso i contenuti forniti (storia, contatti).
+-->
+
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tecnova - Infissi, Porte, Zanzariere, Pergolati</title>
+  <meta name="description" content="Tecnova Infissi - produzione e installazione di porte, infissi, zanzariere, gazebi e pergolati. Preventivi gratuiti e assistenza post-vendita.">
+  <link rel="icon" href="assets/logo.png">
+  <style>
+    /* Reset minimale */
+    :root{--blue:#0b53b3;--white:#ffffff;--dark:#123059;--maxw:1100px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#222;background:#fff}
+    a{color:var(--blue);text-decoration:none}
+    .container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+    /* Header */
+    header{background:var(--white);border-bottom:1px solid #e6eefc;position:sticky;top:0;z-index:50}
+    .topbar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{height:56px;width:auto}
+    nav ul{display:flex;gap:18px;list-style:none}
+    nav a{padding:8px 6px;font-weight:600}
+    .cta{background:var(--blue);color:var(--white);padding:10px 14px;border-radius:8px;font-weight:700}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr;align-items:center;gap:28px;padding:40px 0}
+    .hero-inner{display:flex;flex-direction:column;gap:18px}
+    .eyebrow{color:var(--blue);font-weight:700}
+    .title{font-size:28px;font-weight:800;color:var(--dark);line-height:1.05}
+    .lead{color:#334155}
+    .hero-visual{border-radius:12px;overflow:hidden}
+    .hero-visual img{width:100%;height:320px;object-fit:cover;display:block}
+    .buttons{display:flex;gap:12px}
+
+    /* Sections */
+    section{padding:40px 0;border-bottom:1px solid #f2f6fb}
+    h2{font-size:20px;color:var(--dark);margin-bottom:12px}
+    .grid{display:grid;gap:18px}
+
+    /* About */
+    .about{grid-template-columns:1fr;gap:20px}
+    .about p{color:#334155;line-height:1.6}
+
+    /* Services */
+    .services{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:start}
+    .service{background:#fff;padding:18px;border-radius:10px;border:1px solid #eef6ff;min-height:120px}
+    .service h3{margin-bottom:8px;font-size:16px}
+    .service p{font-size:14px;color:#475569}
+
+    /* Gallery */
+    .gallery{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr;gap:18px}
+    .card{background:#fff;padding:18px;border-radius:10px;border:1px solid #eef6ff}
+    .contact-list p{margin-bottom:8px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #dbeafe;margin-bottom:10px}
+    form button{background:var(--blue);color:#fff;padding:10px 14px;border-radius:8px;border:0;font-weight:700}
+
+    /* Footer */
+    footer{padding:26px 0;background:#fbfdff}
+    .footer-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between}
+    .small{font-size:13px;color:#64748b}
+
+    /* Responsive */
+    @media(min-width:800px){
+      .hero{grid-template-columns:1fr 460px}
+      .about{grid-template-columns:1fr 420px}
+      .contact-grid{grid-template-columns:1fr 360px}
+      nav ul{gap:26px}
+      .title{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <img src="assets/logo.png" alt="Tecnova - logo">
+        <div>
+          <div style="font-weight:800;color:var(--dark)">Tecnova di PORCARELLI RENZO &amp; C. s.n.c.</div>
+          <div style="font-size:12px;color:#64748b">Infissi • Porte • Zanzariere • Pergolati</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">Chi siamo</a></li>
+          <li><a href="#services">Servizi</a></li>
+          <li><a href="#gallery">Galleria</a></li>
+          <li><a href="#contact" class="cta">Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">Da oltre 40 anni</div>
+        <h1 class="title">Da oltre 40 anni costruiamo qualità e affidabilità nei vostri spazi</h1>
+        <p class="lead">Tecnova Infissi è specializzata nella progettazione, realizzazione e installazione di porte e finestre in alluminio, zanzariere, gazebi e pergolati. Preventivi gratuiti e assistenza post-vendita.</p>
+        <div class="buttons">
+          <a href="#services" class="cta">I nostri servizi</a>
+          <a href="#contact" style="padding:10px 14px;border-radius:8px;background:#f1f8ff;font-weight:700">Richiedi preventivo</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero.jpg" alt="Infissi e serramenti">
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="grid about">
+        <div>
+          <h2>Chi siamo</h2>
+          <p>
+            La Tecnova Infissi nasce circa 40 anni fa, dall'intuizione di Aurelio Sassaroli, socio fondatore che appena uscito dal sistema produttivo di una grossa azienda del fabrianese per crearsi un proprio lavoro, capì immediatamente che il settore dei serramenti in alluminio era un ambito su cui potersi confrontare con successo e investire energie.
+          </p>
+          <p>
+            A quei tempi il mercato dei serramenti ed infissi proponeva solamente legno classico o serramenti in ferro zincato, ma nessuno dei due materiali forniva adeguate garanzie di massima tenuta alle intemperie, soprattutto di inalterabilità nel tempo. Fu così che si intraprese questa avventura, all'inizio a Valtreara di Genga nel proprio garage e a Camponocecchio poi, in un piccolo laboratorio di pochi metri quadrati, coadiuvato da altre due persone che divennero suoi soci nel corso del tempo.
+          </p>
+          <p>
+            Renzo Porcarelli è a tutt'oggi socio, sempre presente e con la stessa voglia e capacità che lo hanno contraddistinto da sempre. Da circa 16 anni anche David, figlio di Aurelio, è stato coinvolto in questa avventura. L'Azienda da più di un decennio ha ormai raggiunto un volume di affari considerevole, tant'è che si è reso necessario il trasferimento a Moie di Maiolati Spontini. Qui è stato perfezionato il processo produttivo, ormai collaudato e ritenuto ancora più sicuro, e la soddisfazione della clientela che si rivolge a noi con fiducia si percepisce e ci gratifica.
+          </p>
+          <p>
+            Siamo specializzati nella progettazione, realizzazione ed installazione di porte e finestre in alluminio, e di arredi in legno e soluzioni modulari da giardino. Tutti i nostri prodotti sono garantiti, sicuri, altamente affidabili, e con un rapporto qualità prezzo senza pari in tutta la regione. Inoltre, il nostro servizio assistenza garantisce interventi rapidi e puntuali, anche ben oltre la durata della garanzia.
+          </p>
+          <p><em>La Tecnova Infissi vi aspetta quindi con le migliori soluzioni per le Vostre idee, con preventivi gratuiti, progetti esemplificativi in CAD e lo stesso entusiasmo di sempre.</em></p>
+          <p style="margin-top:10px;font-weight:700;color:var(--blue)">Lo Staff Tecnova Infissi Moie.</p>
+        </div>
+        <div>
+          <div class="card">
+            <h2>Informazioni</h2>
+            <div class="contact-list">
+              <p><strong>Indirizzo:</strong> Via Clementina 42, Moie di Maiolati Spontini (AN) - 60030</p>
+              <p><strong>Telefono:</strong> 0731 701211</p>
+              <p><strong>Email:</strong> <a href="mailto:direzione@tecnovasnc.com">direzione@tecnovasnc.com</a></p>
+              <p><strong>Sito:</strong> <a href="https://tecnovasnc.com">tecnovasnc.com</a></p>
+            </div>
+            <div style="margin-top:12px">
+              <a href="#contact" class="cta">Contattaci</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>I nostri servizi</h2>
+      <div class="grid services">
+        <div class="service">
+          <h3>Porte interne ed esterne</h3>
+          <p>Progettazione e fornitura di porte su misura per ogni esigenza, con installazione professionale.</p>
+        </div>
+        <div class="service">
+          <h3>Infissi in alluminio</h3>
+          <p>Serramenti in alluminio resistenti e performanti per isolamento termico e durata nel tempo.</p>
+        </div>
+        <div class="service">
+          <h3>Zanzariere</h3>
+          <p>Soluzioni su misura per proteggere gli ambienti senza rinunciare allo stile.</p>
+        </div>
+        <div class="service">
+          <h3>Gazebi e pergolati</h3>
+          <p>Strutture modulari e personalizzate per il tuo giardino e gli spazi esterni.</p>
+        </div>
+        <div class="service">
+          <h3>Arredi in legno</h3>
+          <p>Progetti e realizzazioni di arredi per spazi esterni in legno, funzionali e duraturi.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2>Galleria</h2>
+      <div class="grid gallery">
+        <img src="assets/gallery1.jpg" alt="Infisso 1">
+        <img src="assets/gallery2.jpg" alt="Infisso 2">
+        <img src="assets/gallery3.jpg" alt="Pergolato">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contatti</h2>
+      <div class="grid contact-grid">
+        <div class="card">
+          <h3>Vieni a trovarci</h3>
+          <p>Via Clementina 42, Moie di Maiolati Spontini (AN) - 60030</p>
+          <p>Tel: 0731 701211</p>
+          <p>Email: <a href="mailto:direzione@tecnovasnc.com">direzione@tecnovasnc.com</a></p>
+          <p style="margin-top:10px"><a target="_blank" href="https://www.google.com/maps/search/?api=1&query=Via+Clementina+42+Moie+di+Maiolati+Spontini+AN">Apri in Google Maps</a></p>
+        </div>
+
+        <div class="card">
+          <h3>Richiedi un preventivo</h3>
+          <!-- Questo form usa mailto: come fallback; per invii server-side sarà necessario un backend o un form provider -->
+          <form action="mailto:direzione@tecnovasnc.com" method="post" enctype="text/plain">
+            <input type="text" name="nome" placeholder="Nome" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="text" name="telefono" placeholder="Telefono (opzionale)">
+            <textarea name="messaggio" rows="5" placeholder="Descrivi la tua richiesta" required></textarea>
+            <button type="submit">Invia richiesta</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <img src="assets/logo.png" alt="logo" style="height:46px">
+        <div class="small">&copy; <span id="year"></span> Tecnova di Porcarelli Renzo &amp; C. s.n.c. | Tutti i diritti riservati</div>
+      </div>
+      <div class="small">Indirizzo: Via Clementina 42, Moie di Maiolati Spontini (AN) • Tel: 0731 701211 • Email: direzione@tecnovasnc.com</div>
+    </div>
+  </footer>
+
+  <script>
+    // Anno nel footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scrolling per ancore
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        const tar = document.querySelector(this.getAttribute('href'));
+        if(tar) tar.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
