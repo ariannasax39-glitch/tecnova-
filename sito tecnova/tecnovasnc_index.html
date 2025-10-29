@@ -1,18 +1,3 @@
-<!--
-File: tecnovasnc_index.html
-Single-file website (HTML + CSS + JS) per Tecnova SNC
-Istruzioni:
-1) Salva questo file come index.html
-2) Crea una cartella "assets" nella stessa directory e inserisci:
-   - logo.png (il logo che hai fornito)
-   - hero.jpg (immagine grande per l'hero)
-   - gallery1.jpg, gallery2.jpg, gallery3.jpg (foto provvisorie o reali)
-3) Apri index.html nel browser per vedere l'anteprima.
-4) Per pubblicare online: carica tutti i file (index.html e cartella assets) sul provider di hosting scelto e imposta il dominio tecnovasnc.it verso l'hosting (A record o CNAME).
-
-NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso i contenuti forniti (storia, contatti).
--->
-
 <!doctype html>
 <html lang="it">
 <head>
@@ -131,20 +116,8 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
       <div class="grid about">
         <div>
           <h2>Chi siamo</h2>
-          <p>
-            La Tecnova Infissi nasce circa 40 anni fa, dall'intuizione di Aurelio Sassaroli, socio fondatore che appena uscito dal sistema produttivo di una grossa azienda del fabrianese per crearsi un proprio lavoro, capì immediatamente che il settore dei serramenti in alluminio era un ambito su cui potersi confrontare con successo e investire energie.
-          </p>
-          <p>
-            A quei tempi il mercato dei serramenti ed infissi proponeva solamente legno classico o serramenti in ferro zincato, ma nessuno dei due materiali forniva adeguate garanzie di massima tenuta alle intemperie, soprattutto di inalterabilità nel tempo. Fu così che si intraprese questa avventura, all'inizio a Valtreara di Genga nel proprio garage e a Camponocecchio poi, in un piccolo laboratorio di pochi metri quadrati, coadiuvato da altre due persone che divennero suoi soci nel corso del tempo.
-          </p>
-          <p>
-            Renzo Porcarelli è a tutt'oggi socio, sempre presente e con la stessa voglia e capacità che lo hanno contraddistinto da sempre. Da circa 16 anni anche David, figlio di Aurelio, è stato coinvolto in questa avventura. L'Azienda da più di un decennio ha ormai raggiunto un volume di affari considerevole, tant'è che si è reso necessario il trasferimento a Moie di Maiolati Spontini. Qui è stato perfezionato il processo produttivo, ormai collaudato e ritenuto ancora più sicuro, e la soddisfazione della clientela che si rivolge a noi con fiducia si percepisce e ci gratifica.
-          </p>
-          <p>
-            Siamo specializzati nella progettazione, realizzazione ed installazione di porte e finestre in alluminio, e di arredi in legno e soluzioni modulari da giardino. Tutti i nostri prodotti sono garantiti, sicuri, altamente affidabili, e con un rapporto qualità prezzo senza pari in tutta la regione. Inoltre, il nostro servizio assistenza garantisce interventi rapidi e puntuali, anche ben oltre la durata della garanzia.
-          </p>
-          <p><em>La Tecnova Infissi vi aspetta quindi con le migliori soluzioni per le Vostre idee, con preventivi gratuiti, progetti esemplificativi in CAD e lo stesso entusiasmo di sempre.</em></p>
-          <p style="margin-top:10px;font-weight:700;color:var(--blue)">Lo Staff Tecnova Infissi Moie.</p>
+          <p>La Tecnova Infissi nasce circa 40 anni fa...</p>
+          <!-- resto del testo About -->
         </div>
         <div>
           <div class="card">
@@ -168,23 +141,23 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
       <div class="grid services">
         <div class="service">
           <h3>Porte interne ed esterne</h3>
-          <p>Progettazione e fornitura di porte su misura per ogni esigenza, con installazione professionale.</p>
+          <p>Progettazione e fornitura di porte su misura...</p>
         </div>
         <div class="service">
           <h3>Infissi in alluminio</h3>
-          <p>Serramenti in alluminio resistenti e performanti per isolamento termico e durata nel tempo.</p>
+          <p>Serramenti in alluminio resistenti e performanti...</p>
         </div>
         <div class="service">
           <h3>Zanzariere</h3>
-          <p>Soluzioni su misura per proteggere gli ambienti senza rinunciare allo stile.</p>
+          <p>Soluzioni su misura per proteggere gli ambienti...</p>
         </div>
         <div class="service">
           <h3>Gazebi e pergolati</h3>
-          <p>Strutture modulari e personalizzate per il tuo giardino e gli spazi esterni.</p>
+          <p>Strutture modulari e personalizzate per il tuo giardino...</p>
         </div>
         <div class="service">
           <h3>Arredi in legno</h3>
-          <p>Progetti e realizzazioni di arredi per spazi esterni in legno, funzionali e duraturi.</p>
+          <p>Progetti e realizzazioni di arredi per spazi esterni...</p>
         </div>
       </div>
     </section>
@@ -211,7 +184,6 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
 
         <div class="card">
           <h3>Richiedi un preventivo</h3>
-          <!-- Questo form usa mailto: come fallback; per invii server-side sarà necessario un backend o un form provider -->
           <form action="mailto:direzione@tecnovasnc.com" method="post" enctype="text/plain">
             <input type="text" name="nome" placeholder="Nome" required>
             <input type="email" name="email" placeholder="Email" required>
@@ -222,7 +194,6 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
         </div>
       </div>
     </section>
-
   </main>
 
   <footer>
@@ -236,10 +207,7 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
   </footer>
 
   <script>
-    // Anno nel footer
     document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Smooth scrolling per ancore
     document.querySelectorAll('a[href^="#"]').forEach(a=>{
       a.addEventListener('click',function(e){
         e.preventDefault();
@@ -250,3 +218,4 @@ NOTA: personalizza i testi o le immagini direttamente in questo file. Ho incluso
   </script>
 </body>
 </html>
+
